@@ -1,4 +1,4 @@
-Welcome to the opencalphad wiki!
+Welcome to the Open Calphad (OC) wiki!
 This is an attempt to create an open souce thermodynamic software aimed at applications in materials science.
 
 Computational Thermodynamcs (CT) is an important link between more basic materials science like Density Functional Theory (DFT) and simulations of phase transformations like Phase Field (PF) providing information of the set of stable phases, chemical potentials, heat capacities etc.
