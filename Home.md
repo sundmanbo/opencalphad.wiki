@@ -8,7 +8,7 @@ Computational Thermodynamcs (CT) is an important link between more basic materia
 The work has started and as I plan to finally revise the datastructure I will also have a version 3 with bugfixes.
 
 ### OC version 3
-The work on OC version 3 was finished in January 2016.  It includes an isoC binding for use together with C++ application software.  Multicomponent equilibria now works well for many different kinds of conditions and I have added a facility to assess model parameters using experimental data.  It is also possible to calculate equilibria in parallel using OpenMP.  The source code has be reorganized to make it easier to maintain and develop.
+The work on OC version 3 was finished in January 2016.  It includes an isoC binding for use together with C++ application software.  Multicomponent equilibria now works well for many different kinds of conditions and I have added a facility to assess model parameters using experimental data.  It is also possible to calculate equilibria in parallel using OpenMP. 
 
 ### OC version 2
 The second version was released in February 2015 and it included the ionic two-sublattice liquid model and also facilties to calculate and plot (using GNUPLOT) property and some simple phase diagrams.  Currently only binary phase diagrams work reasonably and it is fragile.
