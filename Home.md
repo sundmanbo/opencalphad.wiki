@@ -1,13 +1,13 @@
-Welcome to the Open Calphad (OC) wiki!
+# Welcome to the Open Calphad (OC) wiki!
 
 OC is an initiative to create an open souce thermodynamic software for applications in materials science.  It aims to provide facilities for multicomponent equilibrium calculations using the Compound Energy Formalism (CEF) and other models both for interactive calculations and in application software.
 
 Computational Thermodynamcs (CT) is an important link between more basic materials science like Density Functional Theory (DFT) and simulations of phase transformations like Phase Field (PF) providing information of the set of stable phases, chemical potentials, heat capacities etc.
 
-## OC version 4
+### ## OC version 4
 The work has started and as I plan to finally revise the datastructure I will also have a version 3 with bugfixes.
 
-## OC version 3
+### ## OC version 3
 The work on OC version 3 was finished in January 2016.  It includes an isoC binding for use together with C++ application software.  Multicomponent equilibria now works well for many different kinds of conditions and I have added a facility to assess model parameters using experimental data.  It is also possible to calculate equilibria in parallel using OpenMP.  The source code has be reorganized to make it easier to maintain and develop.
 
 ## OC version 2
