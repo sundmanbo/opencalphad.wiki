@@ -4,6 +4,9 @@ OC is an initiative to create an open souce thermodynamic software for applicati
 
 Computational Thermodynamcs (CT) is an important link between more basic materials science like Density Functional Theory (DFT) and simulations of phase transformations like Phase Field (PF) providing information of the set of stable phases, chemical potentials, heat capacities etc.
 
+### OC version 5
+This version is available since March on the opencalphad.org and is updated regularly here.  The main work at present is to extend the assessment module with more facilities.  
+
 ### OC version 4
 This version is released and available also at the opencalphad.org web page.  I did not manage to revise completely the data structure but step/map and general convergence for single equilibria are improved and P-V dependence included.  On github more updates will become available hopefully each week something new.
 
