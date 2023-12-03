@@ -2,7 +2,7 @@
 
 OC is an initiative to create an open source thermodynamic software for applications in materials science.  It aims to provide facilities for multi-component equilibrium calculations using the Compound Energy Formalism (CEF) and other models both for interactive calculations and in application software.
 
-Computational Thermodynamics (CT) is an important link between more basic materials science like Density Functional Theory (DFT) and simulations of phase transformations such as Phase Field (PF).  CT provides information of the set of stable phases, their amount and compositions, chemical potentials, heat capacities etc. at varying composition and temperature.
+Computational Thermodynamics (CT) is an important link between more basic materials science like Density Functional Theory (DFT) and simulations of phase transformations using Phase Field (PF) techniques.  CT provides information of the set of stable phases, their amount and compositions, chemical potentials, heat capacities etc. at varying composition and temperature.
 
 ### OC version 6
 This was released May 2020.  A Windows setup file is also available at openpcalphad.org.  The UNIQUAC model is now available and calculations and mapping has been improved.
